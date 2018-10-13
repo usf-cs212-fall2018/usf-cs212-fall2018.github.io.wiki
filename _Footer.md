@@ -1,1 +1,1 @@
-<https://usf-cs212-fall2018.github.io/>
+<div align="center"><a href="https://usf-cs212-fall2018.github.io/">usf-cs212-fall2018.github.io</a></div>
