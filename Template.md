@@ -1,3 +1,17 @@
+### Passing Release
+
+```
+Congratulations, your release passes all of the tests remotely! You are now ready for code review. The signup link is at:
+
+<https://calendar.google.com/calendar/selfsched?sstoken=UUpYWUlCYXBTR1RUfGRlZmF1bHR8Zjg0MDdmN2FkZDIxMzFkMjA3MGMyYjI3MzQ4M2U0NWE>
+
+The appointment times are in Pacific time. Please double-check the time zone of your calendar before signing up. You must be on-time to your appointment. Arriving late or missing code review appointments can result in a point deduction for your project grades!
+
+Remember that you may *not* sign up for more than 1 code review appointment at a time or more than 1 appointment per week, and may *not* sign up for code reviews for future projects until you have fully passed the code review process for this project.
+
+----
+
+```
 
 ### Resubmit for Code Review
 
