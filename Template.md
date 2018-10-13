@@ -55,4 +55,6 @@ Congratulations, you **conditionally** passed code review! The next steps are:
 5. Verify your final release passes the `project` script on the lab computers. *You do not need to create an issue to have the TAs verify this step---we trust that you'll do it yourself.*
 
 When the above is complete, you may begin working on the next project. If you already have another project branch created, you may begin merging that functionality back into the `master` branch after creating your final release.
+
+*Note:* If you still have any old `review` branches for this project, now that you have passed this project you can delete them.
 ```
