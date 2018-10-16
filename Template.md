@@ -16,7 +16,7 @@ Remember that you may *not* sign up for more than 1 code review appointment at a
 ### Resubmit for Code Review
 
 ```
-Please resubmit your project for another **offline** code review. The next steps are:
+Please resubmit your project for another code review. The next steps are:
 
 1. Click the "Merge Pull Request" button to merge the `review` branch into the master branch on Github.
 
