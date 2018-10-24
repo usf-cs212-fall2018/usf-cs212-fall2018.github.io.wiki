@@ -30,7 +30,7 @@ Please resubmit your project for another code review. The next steps are:
 
 **Please do not merge any changes from future projects into your `master` branch until you have fully passed the code review process for this project!**
 
-Remember that you may *not* sign up for an appointment until you have an issue verified by the TA, you may *not* sign up for more than 1 code review appointment at a time or more than 1 appointment per week, and may *not* sign up for code reviews for future projects until you have fully passed the code review process for this project. Failure to follow these policies may result in a 10% point deduction on your code review grade.
+:warning: Remember that you may *not* sign up for an appointment until you have an issue verified by the TA, you may *not* sign up for more than 1 code review appointment at a time or more than 1 appointment per week, and may *not* sign up for code reviews for future projects until you have fully passed the code review process for this project. Failure to follow these policies may result in a 10% point deduction on your code review grade.
 ```
 
 ### Resubmit for Offline Code Review
@@ -46,11 +46,13 @@ Please resubmit your project for another **offline** code review. The next steps
 
 4. Address all of the `TODO` comments. Post on Piazza if there are any comments you do not understand.
 
-5. Follow the same process (creating a project release, opening an issue, ~~and signing up for code review~~) to resubmit your project. Please do this within a week of this review.
+5. Follow the same process (creating a project release, opening an issue assigned to the TA for verification, ~~and signing up for code review~~) to resubmit your project. Please do this within a week of this review.
 
-6. After your issue is verified by the TA, create a new issue assigned to @sjengle and ask for an offline code review. Please include the new release version in the issue title.
+    :warning: **Do not skip this step!**
 
-**Please do not merge any changes from future projects into your `master` branch until you have fully passed the code review process for this project!**
+6. AFTER your issue is verified by the TA, create a new issue assigned to @sjengle and ask for an offline code review. Please include the new release version in the issue title.
+
+:warning: **Please do not merge any changes from future projects into your `master` branch until you have fully passed the code review process for this project!**
 ```
 
 ### Conditional Pass
@@ -64,11 +66,13 @@ Congratulations, you **conditionally** passed code review! The next steps are:
 
 3. Pull the changes to the `master` branch into your Eclipse environment.
 
-4. Address any remaining `TODO` comments before starting the next project, and make a final project release for this project. Do NOT mark this as a pre-release! **Do not skip this step!**
+4. Address any remaining `TODO` comments before starting the next project, and make a **final project release** for this project. Do NOT mark this as a pre-release! 
 
-5. Verify your final release passes the `project` script on the lab computers. *You do not need to create an issue to have the TAs verify this step---we trust that you'll do it yourself.*
+    :warning: **Do not skip this step!**
 
-When the above is complete, you may begin working on the next project. If you already have another project branch created, you may begin merging that functionality back into the `master` branch after creating your final release.
+5. You must **verify your final release** passes the `project` script on the lab computers. *You do not need to create an issue to have the TAs verify this step---we trust that you'll do it yourself.*
 
-*Note:* If you still have any old `review` branches for this project, now that you have passed this project you can delete them.
+:information_source: When the above is complete, you may begin working on the next project. If you already have another project branch created, you may begin merging that functionality back into the `master` branch after creating your final release.
+
+:information_source: If you still have any old `review` branches for this project, now that you have passed this project you can delete them.
 ```
