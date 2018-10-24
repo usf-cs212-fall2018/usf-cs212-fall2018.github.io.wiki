@@ -58,7 +58,7 @@ Please resubmit your project for another **offline** code review. The next steps
 ### Conditional Pass
 
 ```
-Congratulations, you **conditionally** passed code review! The next steps are:
+Congratulations, you **conditionally** passed code review and your code review grade has been updated in Canvas! The next steps are:
 
 1. Click the "Merge Pull Request" button to merge the `review` branch into the `master` branch on Github.
 
@@ -71,6 +71,8 @@ Congratulations, you **conditionally** passed code review! The next steps are:
     :warning: **Do not skip this step!**
 
 5. You must **verify your final release** passes the `project` script on the lab computers. *You do not need to create an issue to have the TAs verify this step---we trust that you'll do it yourself.*
+
+:warning: If you fail to follow the steps above, especially steps 4 and 5, your code review grade will be retroactively adjusted with up to a 10% penalty.
 
 :information_source: When the above is complete, you may begin working on the next project. If you already have another project branch created, you may begin merging that functionality back into the `master` branch after creating your final release.
 
